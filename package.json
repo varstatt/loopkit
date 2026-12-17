@@ -48,6 +48,7 @@
     "test": "jest --modulePaths=src",
     "test:coverage": "jest --modulePaths=src --coverage",
     "test:watch": "jest --modulePaths=src --watch",
+    "test:pack": "node scripts/smoke-pack.mjs",
     "lint": "biome check src/",
     "format": "biome check --write src/",
     "prepack": "npm run build"
