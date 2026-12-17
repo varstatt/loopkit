@@ -1,5 +1,5 @@
-import { computeCycle, computeDelay, computeProgress } from "./timeline";
-import type { AnimationSchema } from "./types";
+import { computeCycle, computeDelay, computeProgress } from "./timeline.js";
+import type { AnimationSchema } from "./types.js";
 
 describe("computeDelay", () => {
   it("returns sequence * stagger", () => {

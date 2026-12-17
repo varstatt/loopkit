@@ -1,4 +1,4 @@
-import type { AnimationSchema, SchemaElement } from "./types";
+import type { AnimationSchema, SchemaElement } from "./types.js";
 
 /**
  * Render schema as SVG markup string at final frame (all animations at t=1).

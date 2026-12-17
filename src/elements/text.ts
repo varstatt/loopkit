@@ -1,6 +1,6 @@
-import { isColorValue } from "../color";
-import { svgEl } from "../renderer";
-import type { AnimationTrack, ResolvedElement, TextElement } from "../types";
+import { isColorValue } from "../color.js";
+import { svgEl } from "../renderer.js";
+import type { AnimationTrack, ResolvedElement, TextElement } from "../types.js";
 
 /** Map schema property names to SVG attribute names for text. */
 const ATTR_MAP: Record<string, string> = {

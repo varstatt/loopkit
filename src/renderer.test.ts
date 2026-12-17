@@ -1,4 +1,4 @@
-import { createSvgRoot, mount, setAttrs, svgEl } from "./renderer";
+import { createSvgRoot, mount, setAttrs, svgEl } from "./renderer.js";
 
 describe("svgEl", () => {
   it("creates an SVG element in SVG namespace", () => {

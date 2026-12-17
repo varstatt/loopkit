@@ -1,15 +1,15 @@
-import { createElement } from "./elements";
-import { createEngine } from "./engine";
-import { createSvgRoot, mount } from "./renderer";
-import { computeCycle } from "./timeline";
+import { createElement } from "./elements/index.js";
+import { createEngine } from "./engine.js";
+import { createSvgRoot, mount } from "./renderer.js";
+import { computeCycle } from "./timeline.js";
 import type {
   AnimationInstance,
   AnimationSchema,
   ResolvedElement,
-} from "./types";
+} from "./types.js";
 
-export { lerpColor, parseHex, rgbToHex } from "./color";
-export { renderToString } from "./render-string";
+export { lerpColor, parseHex, rgbToHex } from "./color.js";
+export { renderToString } from "./render-string.js";
 // Type re-exports
 export type {
   AnimateConfig,
@@ -22,7 +22,7 @@ export type {
   SchemaElement,
   TextElement,
   TriggerMode,
-} from "./types";
+} from "./types.js";
 
 /**
  * Create an animated SVG and mount it into the container.

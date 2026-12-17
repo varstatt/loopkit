@@ -1,4 +1,4 @@
-import type { EasingName } from "./types";
+import type { EasingName } from "./types.js";
 
 export type EasingFn = (t: number) => number;
 

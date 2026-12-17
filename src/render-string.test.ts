@@ -1,5 +1,5 @@
-import { renderToString } from "./render-string";
-import type { AnimationSchema } from "./types";
+import { renderToString } from "./render-string.js";
+import type { AnimationSchema } from "./types.js";
 
 describe("renderToString", () => {
   const schema: AnimationSchema = {

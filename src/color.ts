@@ -1,4 +1,4 @@
-import type { RGB } from "./types";
+import type { RGB } from "./types.js";
 
 export function parseHex(hex: string): RGB {
   if (!hex || typeof hex !== "string") return [255, 255, 255];

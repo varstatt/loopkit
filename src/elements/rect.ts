@@ -1,6 +1,6 @@
-import { isColorValue } from "../color";
-import { svgEl } from "../renderer";
-import type { AnimationTrack, RectElement, ResolvedElement } from "../types";
+import { isColorValue } from "../color.js";
+import { svgEl } from "../renderer.js";
+import type { AnimationTrack, RectElement, ResolvedElement } from "../types.js";
 
 const ATTR_MAP: Record<string, string> = {
   x: "x",

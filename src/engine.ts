@@ -1,7 +1,7 @@
-import { lerpColor } from "./color";
-import { getEasing } from "./easing";
-import { computeProgress } from "./timeline";
-import type { AnimationInstance, ResolvedElement } from "./types";
+import { lerpColor } from "./color.js";
+import { getEasing } from "./easing.js";
+import { computeProgress } from "./timeline.js";
+import type { AnimationInstance, ResolvedElement } from "./types.js";
 
 interface EngineOptions {
   loop: boolean;

@@ -1,5 +1,5 @@
-import { createAnimation, renderToString } from "./index";
-import type { AnimationSchema } from "./types";
+import { createAnimation, renderToString } from "./index.js";
+import type { AnimationSchema } from "./types.js";
 
 const schema: AnimationSchema = {
   width: 460,
