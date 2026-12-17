@@ -1,6 +1,10 @@
-import { isColorValue } from "../color";
-import { svgEl } from "../renderer";
-import type { AnimationTrack, BadgeElement, ResolvedElement } from "../types";
+import { isColorValue } from "../color.js";
+import { svgEl } from "../renderer.js";
+import type {
+  AnimationTrack,
+  BadgeElement,
+  ResolvedElement,
+} from "../types.js";
 
 export function createBadgeElement(
   el: BadgeElement,

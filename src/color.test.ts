@@ -1,4 +1,10 @@
-import { isColorValue, lerpColor, lerpRgb, parseHex, rgbToHex } from "./color";
+import {
+  isColorValue,
+  lerpColor,
+  lerpRgb,
+  parseHex,
+  rgbToHex,
+} from "./color.js";
 
 describe("parseHex", () => {
   it("parses 6-digit hex", () => {

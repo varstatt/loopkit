@@ -1,6 +1,6 @@
 {
   "name": "loopkit",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Lightweight schema-driven SVG animation engine. Define animations as data, render to DOM or string. Zero dependencies.",
   "keywords": [
     "svg",
@@ -48,6 +48,7 @@
     "test": "jest --modulePaths=src",
     "test:coverage": "jest --modulePaths=src --coverage",
     "test:watch": "jest --modulePaths=src --watch",
+    "test:pack": "node scripts/smoke-pack.mjs",
     "lint": "biome check src/",
     "format": "biome check --write src/",
     "prepack": "npm run build"

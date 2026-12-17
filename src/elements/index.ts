@@ -1,8 +1,8 @@
-import type { ResolvedElement, SchemaElement } from "../types";
-import { createBadgeElement } from "./badge";
-import { createCircleElement } from "./circle";
-import { createRectElement } from "./rect";
-import { createTextElement } from "./text";
+import type { ResolvedElement, SchemaElement } from "../types.js";
+import { createBadgeElement } from "./badge.js";
+import { createCircleElement } from "./circle.js";
+import { createRectElement } from "./rect.js";
+import { createTextElement } from "./text.js";
 
 export function createElement(
   el: SchemaElement,

@@ -1,4 +1,4 @@
-import type { AnimationSchema } from "./types";
+import type { AnimationSchema } from "./types.js";
 
 export interface CycleConfig {
   /** Total animation duration in seconds (before hold). */

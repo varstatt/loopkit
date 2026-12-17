@@ -1,4 +1,4 @@
-import { easings, getEasing } from "./easing";
+import { easings, getEasing } from "./easing.js";
 
 describe("easings", () => {
   for (const [name, fn] of Object.entries(easings)) {
